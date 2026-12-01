@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf0">
+  <meta name="description" content="Explore independent AR Wallet information, app-interface previews, digital safety guidance, privacy considerations and frequently asked questions.">
+  <meta name="robots" content="index,follow">
+  <title>AR Wallet – Information, App Preview & Safety Guide</title>
+  <link rel="icon" type="image/jpeg" href="assets/arwallet-logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#222018;--muted:#777064;--gold:#f5b900;--orange:#f28a00;--cream:#fffaf0;--paper:#fff;--line:#eee5d5;--soft:#fff4d7;--shadow:0 22px 60px rgba(100,69,0,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1140px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,250,240,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(238,229,213,.8)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font:800 19px Manrope,sans-serif;letter-spacing:-.7px}.brand img{width:48px;height:48px;object-fit:contain;border-radius:13px}.navlinks{display:flex;align-items:center;gap:27px;font-size:13px;font-weight:700;color:#625b4d}.navlinks a:hover{color:#c78300}
+    .menu{display:none;border:1px solid var(--line);background:white;border-radius:12px;padding:10px 13px;font-weight:700}
+    .hero{padding:82px 0 66px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff0c5;color:#8c6100;padding:8px 13px;border-radius:99px;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:#e5a300}
+    h1,h2,h3{font-family:Manrope,sans-serif;letter-spacing:-1.5px;line-height:1.12}h1{font-size:clamp(42px,5.7vw,68px);margin:22px 0 20px;font-weight:800}h1 span{color:#e49a00}.lead{font-size:17px;color:var(--muted);max-width:580px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:13px;font-size:13px;font-weight:800;border:1px solid var(--line);background:#fff}.btn.primary{background:linear-gradient(135deg,#ffd84e,#f5a900);border-color:#f3bd26;color:#392800;box-shadow:0 10px 25px rgba(235,164,0,.2)}.hero-note{font-size:11px;color:#8c8374;margin-top:18px}
+    .hero-art{position:relative;min-height:420px;display:flex;align-items:center;justify-content:center}.halo{position:absolute;width:370px;height:370px;border-radius:50%;background:radial-gradient(circle,#ffe69b 0,#ffedc3 45%,rgba(255,239,203,0) 72%)}.hero-logo{position:relative;width:min(88%,410px);border-radius:38px;box-shadow:0 28px 60px rgba(188,119,0,.15);mix-blend-mode:multiply}
+    section{padding:76px 0}.section-head{max-width:670px;margin-bottom:34px}.kicker{color:#b17a00;font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}.section-head h2{font-size:clamp(30px,4vw,43px);margin:12px 0}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 8px 28px rgba(72,53,12,.035)}.card-icon{width:42px;height:42px;border-radius:13px;background:#fff1c8;display:grid;place-items:center;font-size:20px}.card h3{font-size:18px;letter-spacing:-.5px;margin:18px 0 8px}.card p{font-size:13px;color:var(--muted);margin:0}
+    .preview{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.preview-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:44px;align-items:center}.preview-image{width:100%;display:block;border-radius:20px;box-shadow:var(--shadow)}.small{font-size:12px;color:var(--muted)}
+    .notice{background:#fff4d7;border:1px solid #f0d99d;border-radius:17px;padding:18px 20px;color:#624b17;font-size:13px}.notice strong{display:block;margin-bottom:5px;color:#47350b}
+    .faq{display:grid;grid-template-columns:1fr 1fr;gap:13px}.faq details{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px 19px}.faq summary{font-weight:800;font-size:14px;cursor:pointer}.faq p{font-size:13px;color:var(--muted);margin:12px 0 0}
+    footer{background:#211d14;color:#fff4dc;padding:42px 0 24px}.foot{display:flex;justify-content:space-between;gap:30px;align-items:flex-start}.foot .brand{color:#fff}.foot p{max-width:520px;color:#c6bda9;font-size:12px}.footlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:#e8d9b9}.copyright{border-top:1px solid #49402d;margin-top:28px;padding-top:18px;color:#b8aa8e;font-size:11px}
+    @media(max-width:800px){.hero-grid,.preview-grid{grid-template-columns:1fr}.hero{padding-top:55px}.hero-art{min-height:300px}.hero-logo{width:min(76%,330px)}.cards{grid-template-columns:1fr 1fr}.navlinks{display:none;position:absolute;top:77px;left:0;right:0;padding:20px;background:var(--cream);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.faq{grid-template-columns:1fr}.foot{flex-direction:column}}
+    @media(max-width:520px){.wrap{width:min(100% - 30px,1140px)}.nav{height:68px}.brand img{width:42px;height:42px}.navlinks{top:67px}.hero{padding:44px 0 45px}.hero-art{min-height:250px}.cards{grid-template-columns:1fr}section{padding:58px 0}.card{padding:21px}}
+  </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"AR Wallet Information","description":"Independent informational resource about the AR Wallet app interface, digital safety and privacy considerations.","inLanguage":"en"}
+  </script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="AR Wallet home"><img src="assets/arwallet-logo.jpg" alt="AR Wallet logo"><span>AR WALLET</span></a>
+    <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+      <a href="#overview">Overview</a><a href="#preview">App Preview</a><a href="#safety">Safety</a><a href="#faq">FAQs</a>
+    </nav>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
+  </div>
+</header>
+<main id="home">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Independent information resource</div>
+        <h1>Understand the <span>AR Wallet</span> experience.</h1>
+        <p class="lead">A clear, independent overview of the app interface, common features, privacy considerations and digital safety practices.</p>
+        <div class="hero-actions"><a class="btn primary" href="#overview">Explore the guide</a><a class="btn" href="#safety">Read safety notes</a></div>
+        <p class="hero-note">This website is an independent informational resource and is not the app operator or an official support channel.</p>
+      </div>
+      <div class="hero-art"><div class="halo"></div><img class="hero-logo" src="assets/arwallet-logo.jpg" alt="AR Wallet orange and yellow app logo"></div>
+    </div>
+  </div>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Explore the information</div><h2>A practical starting point.</h2><p>Use these sections to understand the visible app interface and the questions worth checking before relying on any digital service.</p></div>
+      <div class="cards">
+        <article class="card"><div class="card-icon">⌂</div><h3>App interface overview</h3><p>Review the supplied app screenshots and understand the labels and navigation areas visible in the interface.</p></article>
+        <article class="card"><div class="card-icon">◎</div><h3>Privacy awareness</h3><p>Learn why phone numbers, payment identifiers, device details and transaction records deserve careful handling.</p></article>
+        <article class="card"><div class="card-icon">◇</div><h3>Digital safety</h3><p>Recognise common warning signs such as impersonation, unexpected requests and unverified app downloads.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="preview" id="preview">
+    <div class="wrap preview-grid">
+      <div><div class="kicker">Visual reference</div><h2>App interface preview</h2><p class="lead" style="font-size:15px">The image shows four supplied mobile screenshots: a home screen, login screen, purchase history and account dashboard.</p><p class="small">Screenshots are presented as visual references only. They do not verify current app functionality, operator identity, balances, transaction status or service availability.</p></div>
+      <img class="preview-image" src="assets/arwallet-app-preview.jpg" alt="Four mobile screenshots showing AR Wallet-style home, login, purchases and account screens" loading="lazy">
+    </div>
+  </section>
+
+  <section id="safety">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Important considerations</div><h2>Check before you trust a digital service.</h2><p>Good security habits help protect personal information, regardless of which app or website you use.</p></div>
+      <div class="notice"><strong>Age and financial-service notice</strong>The app screenshots include account, payment and wallet-related features. The site does not provide account registration, trading, deposits, withdrawals, referral instructions or financial recommendations. Financial services may have age and eligibility requirements; do not use them unless you meet the applicable requirements and have appropriate adult guidance.</div>
+      <div class="cards" style="margin-top:18px">
+        <article class="card"><h3>Verify the publisher</h3><p>Check the app publisher and official source independently. Do not assume a logo or familiar name proves authenticity.</p></article>
+        <article class="card"><h3>Protect private details</h3><p>Never share passwords, one-time codes, recovery details or sensitive payment information with strangers.</p></article>
+        <article class="card"><h3>Be careful with downloads</h3><p>Avoid installing APK files from unknown sources. A website screenshot or social post is not proof that a file is safe.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Frequently asked questions</div><h2>What this guide can—and cannot—confirm.</h2></div>
+      <div class="faq">
+        <details><summary>Is this the official AR Wallet website?</summary><p>No. This is an independent informational page. It does not claim to be operated by, affiliated with or endorsed by an app provider.</p></details>
+        <details><summary>Does the app preview prove the service is legitimate?</summary><p>No. Screenshots only show visual material supplied for this page. They do not independently verify a company, service, transaction or security claim.</p></details>
+        <details><summary>Can this website help with account access?</summary><p>No. This site does not collect credentials, process account requests or provide official customer support.</p></details>
+        <details><summary>How should I check an app download?</summary><p>Use independently verified publisher information and trusted distribution sources. Do not install files merely because a message or webpage links to them.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="brand" href="#home"><img src="assets/arwallet-logo.jpg" alt=""><span>AR WALLET</span></a><p>An independent informational resource. The name and logo are used to identify the subject of this guide; no affiliation or endorsement is implied.</p></div>
+      <div class="footlinks"><a href="#overview">Overview</a><a href="#preview">App Preview</a><a href="#safety">Safety</a><a href="#faq">FAQs</a></div>
+    </div>
+    <div class="copyright">© <span id="year"></span> AR Wallet Information. Educational content only.</div>
+  </div>
+</footer>
+<script>
+  const menu=document.getElementById('menu'), nav=document.getElementById('navlinks');
+  menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
